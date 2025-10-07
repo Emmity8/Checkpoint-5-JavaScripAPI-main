@@ -9,6 +9,20 @@
 
 Este projeto é um catálogo de filmes simples, construído com **React** e **Tailwind CSS**. A aplicação foi desenvolvida para demonstrar e praticar conceitos fundamentais do React, como gerenciamento de estado, ciclos de vida de componentes e passagem de propriedades.
 
+## 📀 Instruções de Execução
+
+Para rodar a aplicação, você precisa iniciar tanto a **API** quanto o **frontend React**.
+
+1.  **Iniciar a API (Backend):**
+    Para fornecer os dados à aplicação, execute o servidor da API usando o Node.js:
+    ```bash
+    node server.js
+    ```
+
+2.  **Iniciar o Frontend (React):**
+    Assumindo que você está usando `npm` ou `yarn` para o projeto React (ex: `npm start`), inicie o frontend em outro terminal.
+
+
 ## 🎬 Funcionalidades
 
 - **Exibição de Filmes:** A aplicação exibe uma lista de filmes, mostrando o título, ano e gênero de cada um.
@@ -28,5 +42,6 @@ O projeto é organizado com a seguinte estrutura de componentes:
 
 - `App.jsx`: O componente principal que gerencia o estado (`useState`) e o efeito (`useEffect`). Ele também renderiza o componente `ListaDeFilmes`.
 - `ListaDeFilmes.jsx`: Um componente funcional que recebe a lista de filmes via `props` e renderiza cada item em uma lista.
+- `FormularioFilme.jsx`: Componente responsável por renderizar um formulário. Ele gerencia o estado local dos campos e, ao ser submetido, chama uma função passada via `props` para adicionar o novo filme na lista do componente 'pai'.
 
 ---
