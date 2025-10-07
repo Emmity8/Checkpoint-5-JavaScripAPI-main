@@ -1,9 +1,9 @@
 # Integrantes
 
-Guilherme Moura Gama RM:562162
-Guilherme Ruiz Costa RM:563236
-João Batista Lima Neto RM:563426
-Julio Cesar Augusto Vieira RM:563366
+- Guilherme Moura Gama RM:562162
+- Guilherme Ruiz Costa RM:563236
+- João Batista Lima Neto RM:563426
+- Julio Cesar Augusto Vieira RM:563366
 
 # Catálogo de Filmes
 
